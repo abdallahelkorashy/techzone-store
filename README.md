@@ -10,7 +10,7 @@ TechZone is a desktop e-commerce UI design for a premium electronics store, desi
 | 1   |   Muhammad Saleh Fetouh Elsayad        | C6         | [elsayadm901-1211](https://github.com/elsayadm901-1211)          |
 | 2   |  Abdallah Mohammed Elsayed Elkorashy   | C4         | [abdallahelkorashy](https://github.com/abdallahelkorashy)        |
 | 3   |   Omar Elbakry Yehia Elbakry Yehia     | C4         | [Omar-Elbakry-Yehia](https://github.com/Omar-Elbakry-Yehia)      |
-| 4   |   Omar Abdelaziem Muhammad Soliman     | C4         | [[omarsolimano6345-cpu](https://github.com/omarsolimano6345-cpu) |
+| 4   |   Omar Abdelaziem Muhammad Soliman     | C4         | [omarsolimano6345-cpu](https://github.com/omarsolimano6345-cpu)  |
  
 
 ## Figma links
