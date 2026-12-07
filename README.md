@@ -21,7 +21,7 @@ TechZone is a desktop e-commerce UI design for a premium electronics store, desi
 
 ## Screens
 
-The design file contains exactly 10 top-level frames. Full-length captures of each are in [`design/`](design).
+The design file holds the ten desktop screens plus the standalone Create Account frame. Full-length captures of each are in [`design/`](design).
 
 ### 01 — Home
 Hero banner, category browse, featured products, best sellers, deals countdown, newsletter, footer.
@@ -148,5 +148,4 @@ Sign-up form: full name, email, phone, password, confirm password, terms of serv
 
 - Search states: the Shop screen carries a "Design State Switcher" strip (State 1 Initial, State 2 Results, State 3 No Results). State 2 exists as the separate Search frame (03-search). State 3 is a decorative control only; no designed no-results state exists in the file (confirmed with the designer).
 - Captures were rendered full-length from the Figma prototype at 1280px width; every image shows the complete frame from header to footer.
-- Repository visibility: private.
-- Create Account is a standalone frame in both design files (11 on desktop, 12 on mobile); on desktop it was previously only a tab variant inside the Login frame.
+- Repository visibility: public.
