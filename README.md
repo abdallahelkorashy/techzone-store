@@ -15,9 +15,10 @@ TechZone is a desktop e-commerce UI design for a premium electronics store, desi
 
 ## Figma links
 
-- Interactive prototype (desktop): https://www.figma.com/proto/vCD5guwBSUvAA1wXaNcp5Q/Untitled?node-id=1-1387&p=f&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A1387
-- Desktop design file (view only): https://www.figma.com/design/vCD5guwBSUvAA1wXaNcp5Q/HCI-Desktop?node-id=0-1&p=f&m=draw
-- Mobile design file (view only): https://www.figma.com/design/qHXRKl0zyxK2rxTt3ppeWU/HCI-Mobile?node-id=0-1&p=f&t=3qQn1ipfj2QiMgWp-0
+- Interactive prototype (desktop): https://www.figma.com/proto/vCD5guwBSUvAA1wXaNcp5Q/HCI-Desktop?t=S1U4YTcyQgciC8EE-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&node-id=1-1387&starting-point-node-id=1%3A1387
+- Desktop design file (view only): https://www.figma.com/design/vCD5guwBSUvAA1wXaNcp5Q/HCI-Desktop?t=S1U4YTcyQgciC8EE-0
+- Interactive prototype (desktop): https://www.figma.com/proto/qHXRKl0zyxK2rxTt3ppeWU/HCI-Mobile?node-id=13-5397&t=BO4MTxQB1HgZDHFM-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=13%3A5397
+- Mobile design file (view only): https://www.figma.com/design/qHXRKl0zyxK2rxTt3ppeWU/HCI-Mobile?node-id=0-1&t=BO4MTxQB1HgZDHFM-0
 
 ## Screens
 
