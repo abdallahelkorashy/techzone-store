@@ -22,7 +22,7 @@ TechZone is a desktop e-commerce UI design for a premium electronics store, desi
 
 ## Screens
 
-The design file holds the eleven desktop screens plus the standalone Create Account frame. Full-length captures of each are in [`design/`](design).
+The design file holds the ten desktop screens plus the standalone Create Account frame. Full-length captures of each are in [`design/`](design).
 
 ### 01 — Home
 Hero banner, category browse, featured products, best sellers, deals countdown, newsletter, footer.
